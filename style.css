@@ -1,0 +1,120 @@
+body {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(147, 150, 119, 0.671)), url("images/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: center;
+    background-attachment: fixed;
+    margin: 0;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 16px 32px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.navbar > ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+.logo {
+    height: 50px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+a:hover{
+      color: rgb(117, 129, 88);
+}
+
+/* Hero Section */
+
+
+main{
+padding-top: 150px;
+text-align: center;
+}
+
+.hero h2 {
+    margin: 0 0 20px;
+    font-size: 28px;
+    color: #422f07;
+    font-family: monospace;
+
+}
+
+
+.hero h1 {
+    margin: 5px 5px 20px;
+    font-size: 50px;
+    color: #382f11;
+
+}
+
+
+.hero p {
+    margin: 0 auto;
+    max-width: 600px;
+    line-height: 1.6;
+    color: #413825;
+    font-family: "Lucida Console", "Courier New", monospace;
+
+
+}
+.cta {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.cta button {
+    padding: 12px 28px;
+    font-size: 16px;
+    background-color: #422f07;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background-color: #5a4211;
+    transform: translateY(-2px);
+}
+
+.cta h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.cta h2 a:hover {
+    color: #5a4211;
+    border-bottom-color: #5a4211;
+}
+.cta img{
+    height: 15px;
+}
